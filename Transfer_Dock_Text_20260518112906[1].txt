@@ -1,0 +1,23 @@
+/* FOOTER: Minimalist links at the bottom */
+.social-footer {
+    display: flex;
+    gap: 24px;
+}
+
+.social-icon {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    color: #38bdf8;
+}
+
+/* --- THE RESPONSIVE WEALTH ENGINE --- */
+/* For any screen wider than 768px (tablets, laptops, desktops) */
+@media (min-width: 768px) {
+    .card-container {
+        max-width: 450px; /* Constraints width to keep an app-like layout */
+    }
+}

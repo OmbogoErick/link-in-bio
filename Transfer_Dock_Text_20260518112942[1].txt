@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Ombogo | Portfolio & Links</title>
+    <!-- Linking the external CSS file we will create next -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main wrapper to center everything on the screen -->
+    <div class="card-container">
+
+        <!-- HEADER SECTION: Profile Picture & Bio -->
+        <header class="profile-header">
+            <div class="avatar-container">
+                <img src="profile.jpg" alt="Erick Ombogo Profile Picture" class="avatar">
+            </div>
+            <h1>Erick Ombogo</h1>
+            <p class="tagline">Front-End Developer | Building Responsive Web Experiences</p>
+        </header>
+
+        <!-- MAIN SECTION: The Actionable Links -->
+        <main class="links-section">
+            
+            <!-- Link 1: GitHub Profile -->
+            <a href="https://github.com" target="_blank" class="link-card">
+                <span class="link-text">Explore My GitHub Portfolio</span>
+            </a>
+
+            <!-- Link 2: Featured Project -->
+            <a href="#" target="_blank" class="link-card">
+                <span class="link-text">View My Latest Web Project</span>
+            </a>
+
+            <!-- Link 3: Professional CV/Resume -->
+            <a href="#" target="_blank" class="link-card">
+                <span class="link-text">Download Professional CV</span>
+            </a>
+
+            <!-- Link 4: Direct Email Contact -->
+            <a href="mailto:erickombogo139@gmail.com" class="link-card contact-btn">
+                <span class="link-text">Get In Touch / Hire Me</span>
+            </a>
+
+        </main>
+
+        <!-- FOOTER SECTION: Secondary Social Platforms -->
+        <footer class="social-footer">
+            <a href="#" target="_blank" class="social-icon">LinkedIn</a>
+            <a href="#" target="_blank" class="social-icon">Twitter</a>
+        </footer>
+
+    </div>
+
+</body>
+</html>

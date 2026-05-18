@@ -1,0 +1,41 @@
+/* LINKS: Stacked buttons */
+.links-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* Perfect uniform spacing between links */
+    margin-bottom: 32px;
+}
+
+.link-card {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background-color: #1e293b; /* Slightly lighter slate for contrast */
+    border: 1px solid #334155;
+    border-radius: 12px;       /* Smooth rounded corners */
+    text-decoration: none;      /* Removes the default underline */
+    color: #f8fafc;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;  /* Smooth response effect */
+}
+
+/* Interactive hover and touch effect */
+.link-card:hover {
+    background-color: #334155;
+    border-color: #38bdf8;
+    transform: translateY(-2px); /* Subtle lift when interacted with */
+}
+
+/* Highlighted Call-to-Action button for getting hired */
+.contact-btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+}
+
+.contact-btn:hover {
+    background-color: #7dd3fc;
+    color: #0f172a;
+}
